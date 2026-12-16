@@ -1,0 +1,19 @@
+{
+  "usuarios": [
+    {
+      "id": "USR-0001",
+      "usuario": "finanzas",
+      "nombre": "Finanzas HORTA",
+      "rol": "FINANZAS",
+      "areaId": null,
+      "permisosAdicionales": [],
+      "permisosRevocados": [],
+      "activo": true,
+      "debeCambiarClave": false,
+      "hash": "scrypt$131072$8$1$f6kB5yWirsok2OAdI4lvig==$a02AqANM7Cq0bvPPmqUjfqnPlXQK8R/A0FUKNmV13Ig=",
+      "creadoEn": "2026-11-30T17:04:56.304Z",
+      "ultimoAcceso": "2026-12-16T19:10:46.634Z",
+      "version": 2
+    }
+  ]
+}

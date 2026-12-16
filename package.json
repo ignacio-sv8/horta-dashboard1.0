@@ -1,0 +1,45 @@
+{
+  "name": "horta-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "HORTA IA - Gestión de Rendiciones. Dashboard administrativo y financiero.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "dev:backend": "node --import tsx --watch backend/src/main.ts",
+    "dev:frontend": "node scripts/dev-frontend.mjs",
+    "build": "node scripts/build.mjs",
+    "start": "node dist/backend/main.mjs",
+    "demo:usuarios": "node --import tsx scripts/demo-usuarios.ts",
+    "demo:reiniciar": "node --import tsx scripts/demo-reiniciar.ts",
+    "usuario:crear": "node --import tsx scripts/crear-usuario.ts",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "format": "prettier --write \"{backend,frontend,shared,scripts,tests}/**/*.{ts,tsx,mjs,css}\"",
+    "format:check": "prettier --check \"{backend,frontend,shared,scripts,tests}/**/*.{ts,tsx,mjs,css}\"",
+    "test": "node --import tsx --test --test-concurrency=1 \"tests/dominio/*.test.ts\" \"tests/api/*.test.ts\"",
+    "test:e2e": "npm run build && node --import tsx --test --test-concurrency=1 \"tests/e2e/*.test.ts\"",
+    "test:postgres": "node --import tsx --test --test-concurrency=1 \"tests/postgres/*.test.ts\"",
+    "docs:generar": "node --import tsx scripts/generar-docs.ts",
+    "verificar": "npm run typecheck && npm run format:check && npm test && npm run build",
+    "test:piloto": "node --import tsx --test tests/piloto/piloto.test.ts tests/piloto/drive.test.mjs tests/piloto/sheets.test.mjs"
+  },
+  "dependencies": {
+    "pdf-lib": "1.17.1",
+    "pg": "^8.23.1",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "react-icons": "5.7.0",
+    "zod": "3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.3",
+    "esbuild": "0.28.2",
+    "playwright": "1.63.0",
+    "prettier": "3.8.1",
+    "tsx": "4.23.12",
+    "typescript": "6.0.3"
+  }
+}

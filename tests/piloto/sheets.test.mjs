@@ -1,0 +1,6 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {CABECERA,sincronizarEstados} from '../../integrations/piloto/sheets-estados.mjs';
+const plan={modo:'OPERATIVO',filas:[{id:'C-1',estadoFinanciero:'APROBADO',periodo:'2026-11',aprobacion:'2026-11-30',version:1,reembolso:'PENDIENTE_AUTORIZACION'}]};
+const fake=()=>{const filas=[CABECERA.slice()];return {filas,leer:async()=>structuredClone(filas),escribir:async cambios=>{for(const c of cambios)filas[c.fila-1]=c.valores;}};};
+test('Sheets: actualización idempotente por ID, no agrega duplicados',async()=>{const s=fake();assert.equal((await sincronizarEstados(plan,{habilitado:true},s)).actualizadas,1);assert.equal((await sincronizarEstados(plan,{habilitado:true},s)).actualizadas,0);assert.equal(s.filas.length,2);});
+test('Sheets: plan de prueba no llama servicios externos',async()=>{await assert.rejects(sincronizarEstados({...plan,modo:'SIMULACION'},{habilitado:true},{}));});
+test('Sheets: cabecera y duplicados bloqueados',async()=>{const s=fake();s.filas[0]=['Otra'];await assert.rejects(sincronizarEstados(plan,{habilitado:true},s));s.filas[0]=CABECERA;s.filas.push(['C-1'],['C-1']);await assert.rejects(sincronizarEstados(plan,{habilitado:true},s));});

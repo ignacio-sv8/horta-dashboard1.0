@@ -1,0 +1,91 @@
+{
+  "name": "09 HORTA PILOTO 22.0 - CICLO SIMULADO (SIN ENVIOS REALES)",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "f5f351db-3aee-4be3-9ae2-5f28759e8eb3",
+      "name": "Piloto - manual",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "minutes",
+              "minutesInterval": 1
+            }
+          ]
+        }
+      },
+      "id": "43da9722-6aed-4dd7-86df-89cbc437191a",
+      "name": "Piloto - cada minuto",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        0,
+        200
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://127.0.0.1:3001/api/v1/integraciones/n8n/piloto/ciclo",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={\"simularFalla\":false}",
+        "options": {
+          "timeout": 30000
+        }
+      },
+      "id": "70032cd0-93f6-4a77-80d1-42cec268fa69",
+      "name": "Simular ciclo financiero y planes",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        340,
+        100
+      ]
+    }
+  ],
+  "connections": {
+    "Piloto - manual": {
+      "main": [
+        [
+          {
+            "node": "Simular ciclo financiero y planes",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Piloto - cada minuto": {
+      "main": [
+        [
+          {
+            "node": "Simular ciclo financiero y planes",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "America/Santiago",
+    "saveDataSuccessExecution": "none",
+    "saveDataErrorExecution": "all"
+  },
+  "pinData": {},
+  "tags": []
+}

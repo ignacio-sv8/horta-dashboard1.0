@@ -1,0 +1,1 @@
+Copie aquí el logotipo oficial con el nombre logo-horta.png y ejecute "npm run build".

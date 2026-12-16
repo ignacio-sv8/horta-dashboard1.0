@@ -1,0 +1,115 @@
+{
+  "version": "22.0-piloto",
+  "archivos": [
+    {
+      "ruta": "backend/src/aplicacion.ts",
+      "original": "462dfa596c3158994e84cbeae4101f24f517c397fc5fec43cbf8a283a8c870c1",
+      "nuevo": "6845f408cf5a957882f279a69cbdd2155a4539804dd9b93236add06e44a81649"
+    },
+    {
+      "ruta": "backend/src/config.ts",
+      "original": "8c3164dda58eacae90c5a9025cbcde8e304dc263ed34b2f0c46828de3053ba10",
+      "nuevo": "56cc5ca0c457912156102309999665889386ec76cb157d2a7552a2bf4da9437f"
+    },
+    {
+      "ruta": "backend/src/main.ts",
+      "original": "89a6a26bde67c9f509062631402d3b0305f95ec0f2c41454ed0387e4dfb14638",
+      "nuevo": "e4295fe76e8af11b6396ed87854b8e51ad68f8f2c22ace00feb3385349a4a893"
+    },
+    {
+      "ruta": "backend/src/repos/postgres/almacenPiloto.ts",
+      "original": null,
+      "nuevo": "f9a4ddaef891c7a06b823410eac8f01fac0e8bdd8f947e947eb581b863d8f2a9"
+    },
+    {
+      "ruta": "backend/src/repos/postgres/pilotoModelo.ts",
+      "original": null,
+      "nuevo": "ca33fe6870f08cd2df10c2c7122acf231b47c83e28f8e987b747429392b9a124"
+    },
+    {
+      "ruta": "backend/src/rutas/administracion.ts",
+      "original": "b01e7d984e33942ecc25a97e54d35ffb61e33f75d50abff67246dd21769116d0",
+      "nuevo": "2b14f8b75bcb6e91be18147c76e472c0dcd6b615cd12bc647d44769c8a48ab05"
+    },
+    {
+      "ruta": "backend/src/rutas/comun.ts",
+      "original": "aeda1919898fcd132b173323c1b7dca41367a2d242c3f265b5900deb29afad80",
+      "nuevo": "e03a45779f91e6bcebe85f90f4603644ffcafc9753bf8a9ab8c3855cca393324"
+    },
+    {
+      "ruta": "backend/src/rutas/index.ts",
+      "original": "adbaa2706c628666ae51b790d3b6b385044d4834ef0191e18cf7d8a111f2dd22",
+      "nuevo": "c5cdaa0b749641a7648965e4793754a3f2a425dd9d551fcd956e89f6c04186e8"
+    },
+    {
+      "ruta": "backend/src/rutas/operacion.ts",
+      "original": "99b1729feb7460295b46b45fc461a592b90ca6248e46fe6a5e58262ca4cfba65",
+      "nuevo": "f76851d73dbadd489663776f9b93d894d714386fa66a605d9d7def4a2883e32f"
+    },
+    {
+      "ruta": "backend/src/rutas/piloto.ts",
+      "original": null,
+      "nuevo": "7857d1b2169e3f25275c6646afd292b3871d5b855caced9c090a7288aed7eed1"
+    },
+    {
+      "ruta": "backend/src/servicios/informes.ts",
+      "original": "9b5aeb3092d994b31b4ccc2b9a3ea99cece7b9dbffa2f139439afd7c8ac557f1",
+      "nuevo": "9e3e4a80df89f6ac41510d4a9e0571d1bfb4b2fe0da2afb2b24fec274661f68a"
+    },
+    {
+      "ruta": "backend/src/servicios/notificaciones.ts",
+      "original": "f966855720b485943e2eec3d37058678e06acfdd3f0989caac8bfbe093a5729a",
+      "nuevo": "3be672fff87a09466f8e29f35083f3f829b1fb5c8b87e5d2967272b1284667d7"
+    },
+    {
+      "ruta": "backend/src/servicios/planIntegraciones.ts",
+      "original": null,
+      "nuevo": "e3832971c431938ab913c3868fccb77bea92340db2238cfe7ccb7c753e4ec4b4"
+    },
+    {
+      "ruta": "frontend/src/componentes/Marco.tsx",
+      "original": "6a02771fe299535016fb1725582a4054555098da249c32e5c35013f0afbfdf51",
+      "nuevo": "c801c3d36e8a8f77f869bfe4adca112ddcb10f70473e7ecb3a371c06ba099892"
+    },
+    {
+      "ruta": "frontend/src/paginas/Administracion.tsx",
+      "original": "10e37e965022ceab2caf447686f427dca243980b365092a55aacce2c9f84c045",
+      "nuevo": "dd281084508bfe9d1d458ac52b680df15398cb77352ea81e22c79494056db148"
+    },
+    {
+      "ruta": "frontend/src/paginas/Inicio.tsx",
+      "original": "658d145e126f139bdb2faaf900ddb96317a1af18d37ea0129c1ed16b26eba99f",
+      "nuevo": "0f974dea36938d11cf3addde4bc76ffe8203039d0cfdae230203fda0aaaf5dfd"
+    },
+    {
+      "ruta": "frontend/src/paginas/Operacion.tsx",
+      "original": "1e7a3e84ebf9a98e908588b15bcde797f9b5804088c30ec2a25136e880c314a2",
+      "nuevo": "f88fd17c3f2ea2b8dd98d370af28f78b9b989b7dfe8d455551ddc799b5b53e83"
+    },
+    {
+      "ruta": "integrations/piloto/drive-organizador.mjs",
+      "original": null,
+      "nuevo": "37a539306bf655b8812742ba8ad6d050cb37eafcb957a9423901bf46f2dc6352"
+    },
+    {
+      "ruta": "integrations/piloto/sheets-estados.mjs",
+      "original": null,
+      "nuevo": "a9bae337d445b973322e1b2c13d479ed0f3a236cda1317b08b7d432c02719723"
+    },
+    {
+      "ruta": "tests/piloto/drive.test.mjs",
+      "original": null,
+      "nuevo": "42a67c10d1287f8b144b52e265b27b05d225c9c829cb2966e412473561d668af"
+    },
+    {
+      "ruta": "tests/piloto/piloto.test.ts",
+      "original": null,
+      "nuevo": "c5f38d03691268aa1dd847c5b92895efd6d7abd97674eaca93ba57f054903d62"
+    },
+    {
+      "ruta": "tests/piloto/sheets.test.mjs",
+      "original": null,
+      "nuevo": "c5815879d6450b5d6d9e9c63295ce80fa266f3387e89bc7757e5359a12cb42c5"
+    }
+  ]
+}

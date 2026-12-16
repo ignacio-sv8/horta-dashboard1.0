@@ -1,0 +1,142 @@
+TAP version 13
+# Subtest: aprobación propia, obligación y aviso juntos; persistencia y auditoría
+ok 1 - aprobación propia, obligación y aviso juntos; persistencia y auditoría
+  ---
+  duration_ms: 4.636207
+  type: 'test'
+  ...
+# Subtest: anticipo imputado sin duplicar, saldo correcto
+ok 2 - anticipo imputado sin duplicar, saldo correcto
+  ---
+  duration_ms: 0.895927
+  type: 'test'
+  ...
+# Subtest: rechazo y gasto empresa no generan reembolso
+ok 3 - rechazo y gasto empresa no generan reembolso
+  ---
+  duration_ms: 0.429741
+  type: 'test'
+  ...
+# Subtest: autorización y registro de pago distintos; repetición bloqueada
+ok 4 - autorización y registro de pago distintos; repetición bloqueada
+  ---
+  duration_ms: 0.871149
+  type: 'test'
+  ...
+# Subtest: bloqueos financieros y de permisos intactos
+ok 5 - bloqueos financieros y de permisos intactos
+  ---
+  duration_ms: 0.270199
+  type: 'test'
+  ...
+# Subtest: cambio externo bloquea el piloto y el registro anterior permanece
+ok 6 - cambio externo bloquea el piloto y el registro anterior permanece
+  ---
+  duration_ms: 0.57447
+  type: 'test'
+  ...
+# Subtest: orden y hora de lectura no afectan la huella
+ok 7 - orden y hora de lectura no afectan la huella
+  ---
+  duration_ms: 0.256879
+  type: 'test'
+  ...
+# Subtest: auditoría alterada se rechaza
+ok 8 - auditoría alterada se rechaza
+  ---
+  duration_ms: 0.950619
+  type: 'test'
+  ...
+# Subtest: puente maestros: autorizar, estado esperado e ID real
+ok 9 - puente maestros: autorizar, estado esperado e ID real
+  ---
+  duration_ms: 1.816419
+  type: 'test'
+  ...
+# Subtest: rebase administrativo conserva decisiones de Finanzas
+ok 10 - rebase administrativo conserva decisiones de Finanzas
+  ---
+  duration_ms: 0.500638
+  type: 'test'
+  ...
+# Subtest: cola independiente omite mensajes históricos y registra resultado simulado
+ok 11 - cola independiente omite mensajes históricos y registra resultado simulado
+  ---
+  duration_ms: 0.729634
+  type: 'test'
+  ...
+# Subtest: plan Drive: trabajador-evento-mes-día, mismo ID; duplicado se omite completo
+ok 12 - plan Drive: trabajador-evento-mes-día, mismo ID; duplicado se omite completo
+  ---
+  duration_ms: 0.622703
+  type: 'test'
+  ...
+# Subtest: plan Sheets no duplica comprobantes y refleja decisión y reembolso
+ok 13 - plan Sheets no duplica comprobantes y refleja decisión y reembolso
+  ---
+  duration_ms: 0.341767
+  type: 'test'
+  ...
+# Subtest: plan de copia nunca llama a Drive
+ok 14 - plan de copia nunca llama a Drive
+  ---
+  duration_ms: 1.34119
+  type: 'test'
+  ...
+# Subtest: crea árbol, mueve una vez y conserva ID y hash
+ok 15 - crea árbol, mueve una vez y conserva ID y hash
+  ---
+  duration_ms: 2.726587
+  type: 'test'
+  ...
+# Subtest: carpeta con nombre ambiguo no se adopta
+ok 16 - carpeta con nombre ambiguo no se adopta
+  ---
+  duration_ms: 0.25761
+  type: 'test'
+  ...
+# Subtest: archivo fuera de la raíz no se mueve
+ok 17 - archivo fuera de la raíz no se mueve
+  ---
+  duration_ms: 0.345303
+  type: 'test'
+  ...
+# Subtest: raíz pública rechazada
+ok 18 - raíz pública rechazada
+  ---
+  duration_ms: 0.416
+  type: 'test'
+  ...
+# Subtest: ID de archivo repetido no mueve ninguno
+ok 19 - ID de archivo repetido no mueve ninguno
+  ---
+  duration_ms: 0.394597
+  type: 'test'
+  ...
+# Subtest: Sheets: actualización idempotente por ID, no agrega duplicados
+ok 20 - Sheets: actualización idempotente por ID, no agrega duplicados
+  ---
+  duration_ms: 1.104662
+  type: 'test'
+  ...
+# Subtest: Sheets: plan de prueba no llama servicios externos
+ok 21 - Sheets: plan de prueba no llama servicios externos
+  ---
+  duration_ms: 0.316238
+  type: 'test'
+  ...
+# Subtest: Sheets: cabecera y duplicados bloqueados
+ok 22 - Sheets: cabecera y duplicados bloqueados
+  ---
+  duration_ms: 1.116811
+  type: 'test'
+  ...
+1..22
+# tests 22
+# suites 0
+# pass 22
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 105.289338
